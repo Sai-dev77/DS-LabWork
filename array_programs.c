@@ -7,22 +7,25 @@ int main(){
 int arr[100];
 
 int sz;
-printf("Enter arr size:");
+printf("Enter array size: ");
 scanf("%d",&sz);
 
-printf("\n Enter elements:");
+printf("Enter elements: ");
 for(int i=0;i<sz;i++){
     scanf("%d",&arr[i]);
 
 }
 
 //traversing
+printf("\nTraversed elements:\n");
 for(int i=0;i<sz;i++){
-    printf("%d \t",arr[i]);
+    printf("%d\t",arr[i]);
 
 }
+printf("\n");
 
 //sorting
+printf("\nSorted elements:\n");
 for(int i=0;i<sz;i++){
     for(int j=0;j<sz-i-1;j++){
         if(arr[j]>arr[j+1]){
@@ -34,17 +37,19 @@ for(int i=0;i<sz;i++){
 }
 printf("\n");
 for(int i=0;i<sz;i++){
-    printf("%d \t",arr[i]);
+    printf("%d\t",arr[i]);
 
 }
+printf("\n");
 
 //insert element
+printf("\nInsert element\n");
 int pos,ele;
-printf("\n enter pos and ele");
+printf("Enter position and element: ");
 scanf("%d %d",&pos,&ele);
 
 if(pos<1 || pos>sz+1){
-    printf("\n invalid");
+    printf("Invalid position.\n");
 }
 else{
     for(int i=sz;i>=pos;i--){
@@ -53,44 +58,48 @@ else{
     arr[pos-1] = ele;
     sz++;
 
-    printf("After addition");
+    printf("After insertion:\n");
 
     for(int i=0;i<sz;i++){
-    printf("%d \t",arr[i]);
+    printf("%d\t",arr[i]);
 
     }
 }
 printf("\n");
 
 //delete element
+printf("\nDelete element\n");
 int pos2;
-printf("enter pos");
+printf("Enter position: ");
 scanf("%d",&pos2);
 
 if(pos2<1 || pos2>sz){
-    printf("\n invalid");
+    printf("Invalid position.\n");
 }
 else{
     for(int i=pos2-1;i<sz-1;i++){
         arr[i] = arr[i+1];
     }
     sz--;
+    printf("After deletion:\n");
     for(int i=0;i<sz;i++){
-        printf("%d \t",arr[i]);
+        printf("%d\t",arr[i]);
     }
+    printf("\n");
 }
 
 //searching
+printf("\nSearching\n");
 int ele2;
-printf("enter the element");
-scanf("%d",ele2);
+printf("Enter the element to search: ");
+scanf("%d",&ele2);
 int low=0;
 int high=sz;
 int mid = (low+high)/2;
 int flag=0;
 while(low<=high){
     if(arr[mid]==ele2){
-        printf("found!");
+        printf("Element found!\n");
         flag=1;
         break;
     }
@@ -103,7 +112,7 @@ while(low<=high){
     mid = (low+high)/2;
 }
 if(flag==0){
-    printf("not found");
+    printf("Element not found.\n");
 }
 
 return 0;

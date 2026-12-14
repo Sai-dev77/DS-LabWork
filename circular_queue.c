@@ -16,48 +16,49 @@ bool isFull(){
 
 void addElement(int ele){
     if(isFull()){
-        printf("\n Queue overflow");
+        printf("Queue overflow.\n");
         return;
     }
     rear = (rear+1)%size;
     queue[rear] = ele;
     count++;
-    printf("\n Added element %d",ele);
+    printf("Added element: %d\n", ele);
 }
 
 void popElement(){
     if(isEmpty()){
-        printf("\n Queue underflow");
+        printf("Queue underflow.\n");
         return;
     }
     front = (front+1) % size;
     int ele = queue[front];
     count--;
-    printf("\n removed ele %d",ele);
+    printf("Removed element: %d\n", ele);
 }
 
 void display(){
     if(isEmpty()){
         return ;
     }
-    printf("\n");
+    printf("Queue elements: ");
     int pointer = front+1;
     for(int i=0;i<count;i++){
-        printf(" %d",queue[pointer]);
+        printf("%d ",queue[pointer]);
         pointer = (pointer+1)%size;
     }
+    printf("\n");
 }
 
 int main(){
 int option;
 while(true){
-    printf("\n Options");
-    printf("\n 1.Push \n 2.Pop \n 3.Display: \n ");
+    printf("\n--- Circular Queue Options ---\n");
+    printf("1. Push\n2. Pop\n3. Display\nChoose an option: ");
     scanf("%d",&option);
     switch(option){
     case 1:
             int ele;
-            printf("\n Enter element to push: ");
+            printf("Enter element to push: ");
             scanf("%d", &ele);
             addElement(ele);
             break;
@@ -68,7 +69,7 @@ while(true){
         display();
         break;
     default:
-        printf("\n Invalid option");
+        printf("Invalid option.\n");
         break;
 
     }

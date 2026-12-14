@@ -28,7 +28,7 @@ void enque(int ele){
 
 void deque(){
     if(count==0){
-            printf("Empty Queue");
+            printf("Empty Queue.\n");
         return;
     }
     struct node* newNode = head;
@@ -39,11 +39,12 @@ void deque(){
 
 void displayQueue(){
     struct node* newNode = head;
-    printf("\n\t");
+    printf("Queue elements: ");
     while(newNode!=NULL){
-        printf("%d \t",newNode->data);
+        printf("%d ",newNode->data);
         newNode = newNode->next;
     }
+    printf("\n");
 }
 
 int main() {
@@ -52,9 +53,9 @@ int main() {
 
     while (true) {
         printf("\n--- Queue Operations ---\n");
-        printf("1.Enqueue element\n");
-        printf("2. Display stack \n");
-        printf("3. Deque element\n");
+        printf("1. Enqueue element\n");
+        printf("2. Display queue\n");
+        printf("3. Dequeue element\n");
         printf("Choose an option: ");
 
         if (scanf("\n %d", &option) != 1) {
@@ -64,10 +65,10 @@ int main() {
 
         switch (option) {
             case 1:
-                printf("\n Enter the element to add: ");
+                printf("Enter the element to add: ");
                 scanf("%d", &ele);
                 enque(ele);
-                break; // done by Sai Chiranth
+                break;
             case 2:
                 displayQueue();
                 break;
@@ -75,7 +76,7 @@ int main() {
                 deque();
                 break;
             default:
-                printf("Error exited"); // done by Sai Chiranth
+                printf("Invalid option.\n");
         }
     }
 

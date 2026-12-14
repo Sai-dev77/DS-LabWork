@@ -9,28 +9,28 @@ void push(int ele){
         top++;
     }
     else{
-        printf("\n Stack OverFlow Error! cannot add more elements");
+        printf("Stack Overflow Error! Cannot add more elements.\n");
     }
 }
 
 void pop(){
     if(top==-1){
-        printf("\n Stack Underflow!");
+        printf("Stack Underflow!\n");
         return;
     }
     top--;
 }
 void peek(){
     int last = top;
-    printf("%d",last);
+    printf("Top index: %d\n", last);
 }
 void display(){
     if(top==-1){
-        printf("\n No elements in stack");
+        printf("No elements in stack.\n");
             return;
     }
     for(int i=top;i>-1;i--){
-        printf("\n %d",arr[i]);
+        printf("%d\n", arr[i]);
     }
 }
 
@@ -38,12 +38,13 @@ int main(){
     int arr[size];
     for(;;){
         int option;
-        printf("\n 1.push 2.pop");
-        printf("\n 3.peek 4.display : ");
+        printf("\n1. Push  2. Pop\n");
+        printf("3. Peek  4. Display\n");
+        printf("Choose an option: ");
         scanf("%d",&option);
         switch(option){
             case 1:
-                printf("\n Enter the element to push: ");
+                printf("Enter the element to push: ");
                 int temp;
                 scanf("%d",&temp);
                 push(temp);
@@ -58,7 +59,7 @@ int main(){
                 display();
                 break;
             default:
-                printf("\n Invalid Option");
+                printf("Invalid Option.\n");
         }
     }
 }

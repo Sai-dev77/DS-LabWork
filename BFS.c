@@ -49,6 +49,7 @@ void BFS(int start, int n)
             }
         }
     }
+    printf("\n");
 }
 
 int main()

@@ -89,7 +89,7 @@ while (i < strlen(infix))
     }
 
     postfix[j] = '\0';
-    printf("\n %s",postfix);
+    printf("Postfix expression: %s\n", postfix);
 
 }
 

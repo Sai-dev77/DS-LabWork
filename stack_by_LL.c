@@ -36,8 +36,9 @@ void pop(){
 
 void displayStack(){
     struct node* newNode = head;
+    printf("Stack elements:\n");
     while(newNode!=NULL){
-        printf("%d \n",newNode->data);
+        printf("%d\n",newNode->data);
         newNode = newNode->next;
     }
 }
@@ -48,9 +49,9 @@ int main() {
 
     while (true) {
         printf("\n--- Stack Operations ---\n");
-        printf("1.Push element\n");
-        printf("2. Display stack \n");
-        printf("3. POP element\n");
+        printf("1. Push element\n");
+        printf("2. Display stack\n");
+        printf("3. Pop element\n");
         printf("Choose an option: ");
 
         if (scanf("\n %d", &option) != 1) {
@@ -60,7 +61,7 @@ int main() {
 
         switch (option) {
             case 1:
-                printf("\n Enter the element to add: ");
+                printf("Enter the element to add: ");
                 scanf("%d", &ele);
                 push(ele);
                 break;
@@ -71,10 +72,9 @@ int main() {
                 pop();
                 break;
             default:
-                printf("Error exited"); // done by Sai Chiranth
+                printf("Invalid option.\n");
         }
     }
 
     return 0;
 }
-// done by Sai Chiranth
