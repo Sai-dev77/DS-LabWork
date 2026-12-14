@@ -1,5 +1,5 @@
 /*
-// done by Sai Chiranth
+
     3. Given a File of N employee records with a set K of Keys(4-digit) which uniquely determine the records in file F.
     Assume that file F is maintained in memory by a Hash Table (HT) of m memory locations with L as the set of memory addresses (2-digit) of locations in HT.
     Let the keys in K and addresses in L are integers.
@@ -65,7 +65,7 @@ int main()
                key, address);
     }
 
-    printf("\nHash Table Contents:\n");
+    printf("\nHash Table Contents:\n"); // done by Sai Chiranth
     printf("Address\tKey\n");
 
     for (i = 0; i < m; i++)
