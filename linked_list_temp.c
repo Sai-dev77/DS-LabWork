@@ -88,7 +88,7 @@ void deleteAtPosition(struct Node** head, int position) {
 
     struct Node* temp = *head;
     for (int i = 0; i < position - 1 && temp != NULL; i++) {
-        temp = temp->next;
+        temp = temp->next; // done by Sai Chiranth
     }
 
     if (temp == NULL || temp->next == NULL) return;
