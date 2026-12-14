@@ -49,7 +49,7 @@ int main(){
                 push(temp);
                 break;
             case 2:
-                pop();
+                pop(); // done by Sai Chiranth
                 break;
             case 3:
                 peek();
