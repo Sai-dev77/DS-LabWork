@@ -67,7 +67,7 @@ int main() {
                 printf("\n Enter the element to add: ");
                 scanf("%d", &ele);
                 enque(ele);
-                break;
+                break; // done by Sai Chiranth
             case 2:
                 displayQueue();
                 break;
@@ -75,7 +75,7 @@ int main() {
                 deque();
                 break;
             default:
-                printf("Error exited");
+                printf("Error exited"); // done by Sai Chiranth
         }
     }
 
