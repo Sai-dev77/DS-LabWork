@@ -1,4 +1,4 @@
-// done by Sai Chiranth
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>
@@ -83,7 +83,7 @@ void deleteElementByValue(struct Node** head, int ele) {
     }
 
     if (temp->next != NULL) {
-        temp->next->prev = temp->prev;
+        temp->next->prev = temp->prev; // done by Sai Chiranth
     }
     if (temp->prev != NULL) {
         temp->prev->next = temp->next;
