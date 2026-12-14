@@ -85,7 +85,7 @@ while (i < strlen(infix))
 
      while (stack[top] != '#')
     {
-        postfix[j++] = stack[top--];
+        postfix[j++] = stack[top--]; // done by Sai Chiranth
     }
 
     postfix[j] = '\0';
