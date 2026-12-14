@@ -55,7 +55,7 @@ while(true){
             printf("\n Enter element to push: ");
             scanf("%d", &ele);
             addElement(ele);
-            break;
+            break; // done by Sai Chiranth
     case 2:
         popElement();
         break;
